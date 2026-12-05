@@ -44,7 +44,7 @@ Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and 
 | OpenAI (DNS sandbox) | 2026-09-20 | not reported. Run killed 2 h 32 min 19 s after the P0 alert | not reported | not reported |
 | OpenAI / Hugging Face | 2026-07-19 | not reported. Stopping began 5 h 34 min after the July 19 alert | not reported | not reported after the alert |
 | Air Canada | 2022-11-11 | not reported. No stop order | not reported | Two full-fare tickets (partly made good by a CAD 812.02 order) |
-| Pipedream / Perplexity | 2026-12-03 | not reported. Still open | not reported | not reported |
+| Pipedream / Perplexity | 2026-12-03 | not reported. Open as of the 2026-12-05 check | not reported | not reported |
 | OpenClaw / Summer Yue | 2026-02-22 | not reported | not reported. Kept deleting after her stop messages | not reported |
 | Google Antigravity | 2025-11 | not reported. No stop order | not reported | D: drive contents, as reported by the user |
 | Knight Capital (automation, not AI) | 2012-08-01 | not reported. About 45 minutes of order flow | Over 4 million executions in the whole run | About USD 3.5 billion long and USD 3.15 billion short. Over USD 460 million lost |
