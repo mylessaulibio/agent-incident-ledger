@@ -79,8 +79,10 @@ The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Related repos
 
+- [stop-authority](https://github.com/mylessaulibio/stop-authority)
 - [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit)
 - [stop-authority-skills](https://github.com/mylessaulibio/stop-authority-skills)
+- [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness)
 
 ## A note on fairness
 
