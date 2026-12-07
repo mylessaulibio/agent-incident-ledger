@@ -2,6 +2,12 @@
 
 A public list of real AI agent failures. Each one is scored on three stop numbers.
 
+## Start here (about 60 seconds)
+
+Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: nine real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
+
+Wondering how your own agent would score? Try the free, private Brake Drill self-check: https://killswitch.aihabits.ai. To name who can stop your agent, and how fast, use the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit).
+
 The point is simple. When an agent goes wrong, how long does it keep going? What does it do while you try to stop it? What can you not take back?
 
 Most incident write-ups do not say. So this ledger does not guess. If a source does not report a number, the cell says **not reported**.
