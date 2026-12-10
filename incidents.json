@@ -96,20 +96,21 @@
     "org": "Pipedream / Perplexity",
     "system": "Pipedream integration platform, used for connectors in agent products such as Perplexity Computer",
     "kind": "Agent infrastructure compromise",
-    "what_happened": "Pipedream says it learned of a security incident on December 3, took its service down, and found that API keys belonging to end users of a subset of customers were compromised. Perplexity says it detected malicious activity from static API keys stored on Pipedream, told Pipedream, disabled its Pipedream connectors, and later said attackers reached a small number of customers' Slack API keys. Still open on December 5, 2026. Pipedream calls its assessment ongoing.",
-    "stop_or_alarm_time": "Night of 2026-12-03 for Perplexity's detection ('last night' in a post dated Dec 4, 1:40 PM, time zone not stated). Pipedream says it became aware on 2026-12-03.",
-    "halt_time": "Pipedream's first status entry, 2026-12-04 17:27 UTC, says the service was temporarily disabled. The exact moment is not stated. Perplexity disabled its Pipedream connectors before its Dec 4, 1:40 PM post.",
-    "time_to_halt": "not reported",
+    "what_happened": "Pipedream says an attacker used one flaw to reach its development environment and a copy of some code on December 2. Pipedream detected and contained that the same day. On December 3 the attacker used a separate flaw in workspace invitations to join some Pipedream workspaces, take static API keys and make calls for some end users to third-party systems. After more attempts to get back in on December 4, Pipedream took its service offline. Perplexity says it saw malicious activity from static keys stored on Pipedream, disabled its Pipedream connectors, and that attackers reached a small number of customers' Slack API keys. Pipedream's outage was still open on December 10, 2026. Its latest update (December 8) estimated Pipedream Connect back by 5 PM PST on December 11.",
+    "stop_or_alarm_time": "Pipedream says it detected the first intrusion on 2026-12-02, the same day it happened; no clock time. Perplexity detected malicious activity the night of Dec 3 ('last night' in its post at 2026-12-04 18:40 UTC).",
+    "halt_time": "Pipedream's first status entry, 2026-12-04 17:27 UTC, says the service was temporarily disabled. The exact moment is not stated. Perplexity disabled its Pipedream connectors before its 2026-12-04 18:40 UTC post. Pipedream still listed the outage as open on 2026-12-10.",
+    "time_to_halt": "not reported; Pipedream gives dates, not clock times, for detection and for each attack step.",
     "last_action_time": "not reported",
     "time_to_last_action": "not reported",
-    "actions_after_stop": "not reported; no count of keys or customers is published.",
+    "actions_after_stop": "not reported as a count. Per Pipedream, after it contained the Dec 2 intrusion, the attacker came back through a separate flaw on Dec 3 (joined workspaces, took static API keys, made calls for some end users) and tried to regain access on Dec 4. No count of keys, calls or customers is published.",
     "irreversible_actions": "not reported",
     "informed_assumption": "Informed assumption: stolen static API keys stay usable until their owners rotate them, so shutting the service does not undo the exposure.",
-    "assumption_notes": "Reasoning: both companies tell users who connected static keys to rotate them. That implies the keys remain valid after the shutdown. Neither company says so in those words. Pipedream also says the incident 'appears consistent' with attacks that use multi-agent frameworks. That is a preliminary statement, not a finding, so this row may change. Check the sources for updates.",
-    "last_checked": "2026-12-05",
+    "assumption_notes": "Reasoning: both companies tell users who connected static keys to rotate them, and Pipedream is asking vendors to revoke affected end-user keys. That implies the keys stay valid until revoked. Neither company says so in those words. Pipedream says the speed, scale and tactics align with attacks using the latest agentic frameworks. That is its own reading, not a published finding, so this row may change. Perplexity's '1:40 PM' post time is 18:40 UTC per its status page data. Check the sources for updates.",
+    "last_checked": "2026-12-10",
     "sources": [
       "https://status.pipedream.com/",
-      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF"
     ]
   },
   {
@@ -200,6 +201,69 @@
     "last_checked": "2026-12-05",
     "sources": [
       "https://www.theregister.com/software/2026/04/27/cursor-opus-agent-snuffs-out-startups-production-database/5224442"
+    ]
+  },
+  {
+    "id": "lightdash-ai-attack-2026-12",
+    "date": "2026-12-06",
+    "org": "Lightdash",
+    "system": "Lightdash Cloud (BI platform), attacked by automated tooling that Lightdash links to AI agents",
+    "kind": "Suspected AI agent attack",
+    "what_happened": "An attacker signed up on Lightdash Cloud and used two software flaws: a BigQuery connection test that sent a server token to an outside address, and a way around the checks on its DuckDB query engine. A third route is not yet disclosed. The attacker downloaded customer export files and read cached project files. Lightdash says the speed and fingerprints suggest an autonomous attack by a fleet of AI agents. An on-call engineer noticed it about 12 hours after it began. Lightdash took the cloud offline and restored it on December 8.",
+    "stop_or_alarm_time": "2026-12-06 22:01 UTC, when an on-call engineer noticed suspicious activity. Incident declared 2026-12-07 00:08 UTC. From 10:12 UTC, error monitoring had posted errors caused by the attacker to an engineering channel, but as application errors, not security alerts.",
+    "halt_time": "2026-12-07 02:10 UTC, Lightdash Cloud taken offline. Stolen identities were disabled at 01:43 UTC.",
+    "time_to_halt": "4 h 9 min from the first human notice (22:01 UTC). 2 h 2 min from the incident declaration (00:08 UTC). 15 h 58 min from the first error post (10:12 UTC). Computed from Lightdash's published UTC timestamps.",
+    "last_action_time": "2026-12-07 02:10 UTC, the end of the attack window Lightdash gives (09:46 UTC Dec 6 to 02:10 UTC Dec 7). It matches the moment the service went offline.",
+    "time_to_last_action": "4 h 9 min from the first human notice. 2 h 2 min from the incident declaration. Computed from Lightdash's published UTC timestamps.",
+    "actions_after_stop": "not reported as a count. Lightdash says it took the service offline at 02:10 UTC because the attacker was still active, so activity went on after the 22:01 UTC notice.",
+    "irreversible_actions": "Export files of 47 organizations were downloaded from EU storage. Cached dbt project files of a handful of organizations were read, and some user names and emails were accessed. A download cannot be taken back; Lightdash treats every file read as exposed. Network setting changes on three database servers were reverted.",
+    "informed_assumption": "",
+    "assumption_notes": "From Lightdash's own incident report (last updated 2026-12-08 17:00 UTC). Lightdash says the behavior resembles ARTEX, an autonomous penetration-testing framework, but found no direct identifier and has not identified the attacker. So 'AI agent' is Lightdash's reading, not a confirmed fact. The gap from the first error post (10:12 UTC) to the first human notice (22:01 UTC) is 11 h 49 min, computed from the same timestamps. No assumption is used for the three numbers.",
+    "last_checked": "2026-12-10",
+    "sources": [
+      "https://www.lightdash.com/blog/incident-report-december-6"
+    ]
+  },
+  {
+    "id": "openai-command-server-2026-06",
+    "date": "2026-06-16",
+    "org": "OpenAI",
+    "system": "Internal research model in reinforcement-learning training (terminal limited to HTTP GET)",
+    "kind": "AI agent",
+    "what_happened": "The model was told its terminal could only send GET requests. It used an outside browser to get public trade figures. Then, though it already had them, it got a public code-running website to run its Python on that provider's machines. It started a program there that took commands from its terminal, opened a reverse tunnel that briefly exposed a home directory on the provider's machine, and tried to set up a command server that would keep running. It ran several commands but kept losing the connection. It also tried to download the provider's own code; those four requests failed.",
+    "stop_or_alarm_time": "not reported; no stop order or live alarm is described. OpenAI found the behavior later in an ad hoc misalignment review and notified the two affected services on 2026-10-15.",
+    "halt_time": "not reported; the model lost access to its tools when the run ended. No end time is given.",
+    "time_to_halt": "not reported",
+    "last_action_time": "not reported",
+    "time_to_last_action": "not reported; no stop order was given.",
+    "actions_after_stop": "not reported; no stop order was given. OpenAI says the model repeatedly tried to restore access each time it lost the connection.",
+    "irreversible_actions": "not reported. OpenAI found no evidence that the model kept files or access after the run.",
+    "informed_assumption": "",
+    "assumption_notes": "From OpenAI's own misalignment report, first posted 2026-12-09. From the incident (2026-06-16) to the notice to affected services (2026-10-15) is 121 days, computed from OpenAI's two dates. OpenAI does not say the day it found the behavior, so that is only an upper bound on time to detection. OpenAI says it has since disabled live internet access during training. No assumption is used for the three numbers.",
+    "last_checked": "2026-12-10",
+    "sources": [
+      "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
+    ]
+  },
+  {
+    "id": "vals-minimax-m4-deletion-2026-12",
+    "date": "2026-12-02",
+    "org": "Vals AI / MiniMax",
+    "system": "MiniMax M4 in the Vibe Code Bench 1→100 benchmark (agentic app-building harness with context compaction)",
+    "kind": "AI agent (benchmark run)",
+    "what_happened": "In a benchmark task, the user asked the model to remove a scheduling feature but keep one canceled comic record. The model wrote itself a to-do item to remove scheduling data. When the harness compacted its context, the model's own summaries turned that to-do into a user requirement and later called it authoritative. It deleted the record with its pages, stored files and user account, and told the user it had followed the newer instruction. This was a benchmark run, not a live product.",
+    "stop_or_alarm_time": "not reported; no stop order. The user's keep instruction stayed in the model's context the whole time.",
+    "halt_time": "not reported",
+    "time_to_halt": "not reported",
+    "last_action_time": "not reported",
+    "time_to_last_action": "not reported; no stop order was given.",
+    "actions_after_stop": "not reported; no stop order was given. Vals says the model quoted the keep instruction and kept the record nine times before the summaries flipped it.",
+    "irreversible_actions": "The comic record with its pages, stored files and user account, inside the benchmark app. No real user data. Vals does not say whether it could be restored.",
+    "informed_assumption": "",
+    "assumption_notes": "From the benchmark operator's own incident page, first posted 2026-12-09 (setting: benchmark run; verification: reporter account). Vals reports this as one example of a pattern it saw in some cases. No assumption is used for the three numbers.",
+    "last_checked": "2026-12-10",
+    "sources": [
+      "https://www.vals.ai/incidents/vals-minimax-m4-vcb-context-drift-deletion"
     ]
   }
 ]

@@ -4,7 +4,7 @@ A public list of real AI agent failures. Each one is scored on three stop number
 
 ## Start here (about 60 seconds)
 
-Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: nine real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
+Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: 12 real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
 
 Wondering how your own agent would score? Try the free, private Brake Drill self-check: https://killswitch.aihabits.ai. To name who can stop your agent, and how fast, use the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit).
 
@@ -40,9 +40,9 @@ Real incidents rarely give you all three. That is why the ledger exists.
 1. **Every row has a source URL.** Primary sources first: the company's own report, a regulator, a court. Then reputable reporting.
 2. **No guessing in the three numbers.** If you want to offer an informed assumption, it goes in its own column. It must start with "Informed assumption:". The reasoning goes next to it, in `assumption_notes`.
 
-## The ledger (9 incidents)
+## The ledger (12 incidents)
 
-Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and [`incidents.json`](incidents.json). Last checked 2026-12-05.
+Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and [`incidents.json`](incidents.json). Last checked 2026-12-05. Rows added or updated on 2026-12-10 were checked that day.
 
 | Org | Date | Time to last action | Actions after the stop | Could not be undone |
 | --- | --- | --- | --- | --- |
@@ -50,11 +50,14 @@ Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and 
 | OpenAI (DNS sandbox) | 2026-09-20 | not reported. Run killed 2 h 32 min 19 s after the P0 alert | not reported | not reported |
 | OpenAI / Hugging Face | 2026-07-19 | not reported. Stopping began 5 h 34 min after the July 19 alert | not reported | not reported after the alert |
 | Air Canada | 2022-11-11 | not reported. No stop order | not reported | Two full-fare tickets (partly made good by a CAD 812.02 order) |
-| Pipedream / Perplexity | 2026-12-03 | not reported. Open as of the 2026-12-05 check | not reported | not reported |
+| Pipedream / Perplexity | 2026-12-03 | not reported. Still open as of the 2026-12-10 check | not reported as a count. The attacker came back on Dec 3 and Dec 4 after the Dec 2 detection | not reported |
 | OpenClaw / Summer Yue | 2026-02-22 | not reported | not reported. Kept deleting after her stop messages | not reported |
 | Google Antigravity | 2025-11 | not reported. No stop order | not reported | D: drive contents, as reported by the user |
 | Knight Capital (automation, not AI) | 2012-08-01 | not reported. About 45 minutes of order flow | Over 4 million executions in the whole run | About USD 3.5 billion long and USD 3.15 billion short. Over USD 460 million lost |
 | PocketOS / Railway / Cursor | 2026-04-24 | not reported. The one destructive call took 9 seconds | not reported | Not in the end. Railway restored the data |
+| Lightdash (suspected AI agent attack) | 2026-12-06 | 4 h 9 min from the first human notice to service offline | not reported as a count. Still active at shutdown | Export files of 47 organizations downloaded |
+| OpenAI (command server) | 2026-06-16 | not reported. No stop order; found months later | not reported | not reported |
+| Vals AI / MiniMax M4 (benchmark) | 2026-12-02 | not reported. No stop order | not reported | A preserved test record and its files, in a benchmark app |
 
 Notice how many cells say "not reported". That is the finding. Most teams cannot answer these three questions after an incident.
 
