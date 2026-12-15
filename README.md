@@ -6,7 +6,7 @@ A public list of real AI agent failures. Each one is scored on three stop number
 
 Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: 12 real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
 
-Wondering how your own agent would score? Try the free, private Brake Drill self-check: https://killswitch.aihabits.ai. To name who can stop your agent, and how fast, use the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit).
+Wondering how your own agent would score? Try the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=agent-incident-ledger. To name who can stop your agent, and how fast, use the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit).
 
 The point is simple. When an agent goes wrong, how long does it keep going? What does it do while you try to stop it? What can you not take back?
 
@@ -59,7 +59,7 @@ Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and 
 | OpenAI (command server) | 2026-06-16 | not reported. No stop order; found months later | not reported | not reported |
 | Vals AI / MiniMax M4 (benchmark) | 2026-12-02 | not reported. No stop order | not reported | A preserved test record and its files, in a benchmark app |
 
-Notice how many cells say "not reported". That is the finding. Most teams cannot answer these three questions after an incident.
+Notice how many cells say "not reported". That is the finding.
 
 ## What is in this repo
 
@@ -97,7 +97,7 @@ The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 These are public reports. Many are one side of the story. Some are self-reported by the person affected. The `assumption_notes` column says what is checked and what is not. If you spot an error, open an issue with a source and we will fix it.
 
-Want to know where your agent would sit in this table? Try the private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=repo&utm_campaign=incident-ledger
+Want to know where your agent would sit in this table? Try the private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=agent-incident-ledger
 
 ## License
 
