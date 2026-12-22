@@ -4,6 +4,8 @@
 
 A public list of real AI agent failures. Each one is scored on three stop numbers.
 
+Data checks pass on Windows, macOS and Linux. [See the test runs](https://github.com/mylessaulibio/agent-incident-ledger/actions/workflows/validate.yml).
+
 ## Start here (about 60 seconds)
 
 Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: 12 real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
