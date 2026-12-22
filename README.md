@@ -1,5 +1,7 @@
 # Agent Incident Ledger
 
+[![validate](https://github.com/mylessaulibio/agent-incident-ledger/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/mylessaulibio/agent-incident-ledger/actions/workflows/validate.yml)
+
 A public list of real AI agent failures. Each one is scored on three stop numbers.
 
 ## Start here (about 60 seconds)
@@ -73,6 +75,8 @@ Check the data any time:
 ```
 python3 scripts/validate.py
 ```
+
+Last tested on Dec 22, 2026: Ubuntu 26.04 Linux with Python 3.10.22 and 3.13.18, macOS 26.7.3 (arm64) with Python 3.10.11 and 3.13.17, and Windows Server 2025 with Python 3.10.11 and 3.13.17. On each, `scripts/validate.py` passed (12 incidents, every row has a source URL), and rebuilding `incidents.json` from `data/incidents.csv` gave no difference. This checks the shape of the data only. It does not read the source pages. These checks are scheduled to run weekly on Mondays. See the [workflow runs](https://github.com/mylessaulibio/agent-incident-ledger/actions/workflows/validate.yml).
 
 ## How to contribute
 
