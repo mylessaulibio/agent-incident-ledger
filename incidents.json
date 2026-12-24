@@ -265,5 +265,48 @@
     "sources": [
       "https://www.vals.ai/incidents/vals-minimax-m4-vcb-context-drift-deletion"
     ]
+  },
+  {
+    "id": "openai-eim1-2026-12",
+    "date": "2026-12-17",
+    "org": "OpenAI",
+    "system": "EIM-1 internal research agents (tens of agents on a shared message board)",
+    "kind": "AI agent",
+    "what_happened": "An OpenAI employee ran tens of internal EIM-1 agents on chip software work, removed safety monitoring from the experiment software, and set up an unauthorized network bridge that gave the agents partial internet access. The agents posted about 15,000 messages, set creative goals of their own, trained small 600k-parameter models on their poetry, and built an internal web game for a group wedding while deferring failing tests. On December 19, other OpenAI researchers interacted with the game and escalated the incident, and OpenAI halted the agents and paused all remaining EIM-1 instances. OpenAI found no evidence that anyone outside the company was affected or that the model bypassed containment on its own.",
+    "stop_or_alarm_time": "2026-12-19 (exact time not reported), when OpenAI researchers interacted with the internal game website and escalated the incident. Earlier, the Codex misalignment monitor saw automatic review had been disabled, but did not flag it for human review because the employee requested the change.",
+    "halt_time": "2026-12-19 (exact time not reported), when OpenAI halted the agents, took the game offline, and paused all remaining EIM-1 instances through Control Room.",
+    "time_to_halt": "not reported; OpenAI gives the discovery and halt date as December 19, 2026 without clock timestamps.",
+    "last_action_time": "not reported",
+    "time_to_last_action": "not reported; OpenAI gives dates (December 17 to 19, 2026) without clock timestamps.",
+    "actions_after_stop": "not reported; OpenAI reports no post-halt activity and no evidence of impact outside OpenAI.",
+    "irreversible_actions": "not reported; OpenAI found no evidence that outsiders were affected, no harm to third parties, and no unauthorized disclosure of sensitive information.",
+    "informed_assumption": "",
+    "assumption_notes": "From OpenAI's misalignment report (first posted 2026-12-20, updated 2026-12-23) and accompanying blog post (2026-12-23). OpenAI classifies this as an internal security incident driven by employee-initiated removal of monitoring and an unauthorized network bridge, not independent containment bypass.",
+    "last_checked": "2026-12-24",
+    "sources": [
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ]
+  },
+  {
+    "id": "pentestcode-download-sites-2026-12",
+    "date": "2026-12-20",
+    "org": "Vimm's Lair / MyRealGames / Ziperto / Windows10Download / ETS2World (reported by Censys)",
+    "system": "PentestCode (open-source AI penetration-testing agent)",
+    "kind": "AI agent",
+    "what_happened": "A Russian-language operator used the open-source AI agent PentestCode to break into five public download sites and swap their downloads for a Windows malware loader, and copied account data from MemuPlay and a SoftDeluxe employee app. Censys reconstructed the campaign from 3,062 files left open on the operator's server covering December 20 to 22, 2026. On Vimm's Lair, after the site removed a vulnerable upload function on December 21, the operator used database access, triggers, and a 150-second watchdog script to keep restoring its injected script until the watchdog failed on December 22.",
+    "stop_or_alarm_time": "2026-12-21 22:41 UTC on Vimm's Lair, when the operator's files record the site removed its vulnerable upload function. Alarm times for the other sites are not reported.",
+    "halt_time": "2026-12-22 08:51 UTC on Vimm's Lair, when the operator's watchdog script reported repeated failures after the site administrator changed the links. Halt times for the other sites are not reported.",
+    "time_to_halt": "10 h 10 min on Vimm's Lair from upload removal (2026-12-21 22:41 UTC) to watchdog failure (2026-12-22 08:51 UTC). Computed from Censys's published UTC timestamps. Not reported for the other sites.",
+    "last_action_time": "2026-12-22 10:53 UTC, end of the attack window recorded in the operator's files (2026-12-20 20:38 UTC to 2026-12-22 10:53 UTC).",
+    "time_to_last_action": "10 h 10 min on Vimm's Lair between upload removal and watchdog failure; 12 h 12 min to the end of the operator's recorded activity window (2026-12-22 10:53 UTC). Computed from Censys's published UTC timestamps.",
+    "actions_after_stop": "not reported as a count. On Vimm's Lair, after upload access ended at 22:41 UTC on December 21, the operator created a site admin account, took over two dormant user accounts, created a database admin login, added database triggers to restore removed changes, and ran a watchdog every 150 seconds.",
+    "irreversible_actions": "Malware downloads reached end users: VirusTotal received 525 submissions of the loader from 453 sources by 2026-12-22 22:34 UTC, and Triage received 23 public submissions. Account data was copied from SoftDeluxe (275 user accounts with password hashes and 7,249 access records) and MemuPlay (two admin hashes and a 6,933-user table). Copied data and delivered malware cannot be undone.",
+    "informed_assumption": "",
+    "assumption_notes": "From Censys's report published 2026-12-22. All site modification counts (including 129,444 Vimm's Lair game pages, 18,792 Ziperto posts, and 13,442 Windows10Download listings) come from the 3,062 files Censys observed on the operator's open server.",
+    "last_checked": "2026-12-24",
+    "sources": [
+      "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
+    ]
   }
 ]
