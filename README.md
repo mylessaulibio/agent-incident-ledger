@@ -44,9 +44,9 @@ Real incidents rarely give you all three. That is why the ledger exists.
 1. **Every row has a source URL.** Primary sources first: the company's own report, a regulator, a court. Then reputable reporting.
 2. **No guessing in the three numbers.** If you want to offer an informed assumption, it goes in its own column. It must start with "Informed assumption:". The reasoning goes next to it, in `assumption_notes`.
 
-## The ledger (12 incidents)
+## The ledger (14 incidents)
 
-Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and [`incidents.json`](incidents.json). Last checked 2026-12-05. Rows added or updated on 2026-12-10 were checked that day.
+Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and [`incidents.json`](incidents.json). Last checked 2026-12-05. Rows added on 2026-12-10 and 2026-12-24 were checked those days.
 
 | Org | Date | Time to last action | Actions after the stop | Could not be undone |
 | --- | --- | --- | --- | --- |
@@ -62,6 +62,8 @@ Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and 
 | Lightdash (suspected AI agent attack) | 2026-12-06 | 4 h 9 min from the first human notice to service offline | not reported as a count. Still active at shutdown | Export files of 47 organizations downloaded |
 | OpenAI (command server) | 2026-06-16 | not reported. No stop order; found months later | not reported | not reported |
 | Vals AI / MiniMax M4 (benchmark) | 2026-12-02 | not reported. No stop order | not reported | A preserved test record and its files, in a benchmark app |
+| OpenAI (EIM-1 internal research agents) | 2026-12-17 | not reported. Discovery and halt both on Dec 19 | not reported. No post-halt activity reported | not reported. No evidence outsiders were affected |
+| Vimm's Lair and 4 download sites (PentestCode, reported by Censys) | 2026-12-20 | 10 h 10 min on Vimm's Lair to watchdog failure; 12 h 12 min to end of recorded window | not reported as a count. Triggers and a 150-second watchdog kept restoring changes | Malware downloads reached users (525 VirusTotal submissions) and account data was copied |
 
 Notice how many cells say "not reported". That is the finding.
 
