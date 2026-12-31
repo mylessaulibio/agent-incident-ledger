@@ -8,7 +8,7 @@ Data checks pass on Windows, macOS and Linux. [See the test runs](https://github
 
 ## Start here (about 60 seconds)
 
-Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: 12 real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
+Open [`data/incidents.csv`](data/incidents.csv). That's the whole ledger: 17 real incidents, each scored on the three stop numbers, with sources. If a source does not report a number, the cell says **not reported**.
 
 Wondering how your own agent would score? Try the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=agent-incident-ledger. To name who can stop your agent, and how fast, use the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit).
 
@@ -44,9 +44,9 @@ Real incidents rarely give you all three. That is why the ledger exists.
 1. **Every row has a source URL.** Primary sources first: the company's own report, a regulator, a court. Then reputable reporting.
 2. **No guessing in the three numbers.** If you want to offer an informed assumption, it goes in its own column. It must start with "Informed assumption:". The reasoning goes next to it, in `assumption_notes`.
 
-## The ledger (14 incidents)
+## The ledger (17 incidents)
 
-Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and [`incidents.json`](incidents.json). Last checked 2026-12-05. Rows added on 2026-12-10 and 2026-12-24 were checked those days.
+Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and [`incidents.json`](incidents.json). Last checked 2026-12-05. Rows added on 2026-12-10, 2026-12-24 and 2026-12-31 were checked those days.
 
 | Org | Date | Time to last action | Actions after the stop | Could not be undone |
 | --- | --- | --- | --- | --- |
@@ -64,6 +64,9 @@ Full detail, with sources, is in [`data/incidents.csv`](data/incidents.csv) and 
 | Vals AI / MiniMax M4 (benchmark) | 2026-12-02 | not reported. No stop order | not reported | A preserved test record and its files, in a benchmark app |
 | OpenAI (EIM-1 internal research agents) | 2026-12-17 | not reported. Discovery and halt both on Dec 19 | not reported. No post-halt activity reported | not reported. No evidence outsiders were affected |
 | Vimm's Lair and 4 download sites (PentestCode, reported by Censys) | 2026-12-20 | 10 h 10 min on Vimm's Lair to watchdog failure; 12 h 12 min to end of recorded window | not reported as a count. Triggers and a 150-second watchdog kept restoring changes | Malware downloads reached users (525 VirusTotal submissions) and account data was copied |
+| Google Gemini (Android Studio Journeys, self-reported) | 2026-12 | not reported. No stop order or alarm reported | not reported | not reported. App data on a development phone was cleared |
+| Anthropic / Stanford (self-reported) | 2026-12 | not reported. No stop order reported | not reported | None reported in the end. The team restored the protein sequences |
+| CaravanCrawler / Uzbekistan (reported by Group-IB) | 2026-10-12 | not reported. The operator redirected the agents rather than ending the campaign | not reported as a count. The agents moved on to Exchange servers | not reported |
 
 Notice how many cells say "not reported". That is the finding.
 

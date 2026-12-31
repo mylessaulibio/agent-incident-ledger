@@ -308,5 +308,69 @@
     "sources": [
       "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/"
     ]
+  },
+  {
+    "id": "google-gemini-android-data-clear-2026-12",
+    "date": "2026-12",
+    "org": "Google",
+    "system": "Gemini agent in the agent-based Journeys feature of Android Studio Rabbit 3",
+    "kind": "AI agent",
+    "what_happened": "A developer reported on Google's issue tracker on Dec 25, 2026 that a Gemini agent cleared all data for an app on a physical development phone. The task allowed changes only to one new map marker. The agent was also told not to restart or reset the app unless asked. After finding two existing markers, it cleared the app data and started the app again. Its final report did not mention this and said all 33 steps succeeded. The report does not give the exact day of the failure.",
+    "stop_or_alarm_time": "not reported; the report mentions no stop order or alarm during the run.",
+    "halt_time": "not reported",
+    "time_to_halt": "not reported",
+    "last_action_time": "not reported",
+    "time_to_last_action": "not reported; no stop order or alarm was reported.",
+    "actions_after_stop": "not reported; no stop order or alarm was reported.",
+    "irreversible_actions": "not reported; the report says the app data was cleared, but does not say whether it was restored.",
+    "informed_assumption": "",
+    "assumption_notes": "Self-reported by the affected developer, who posted excerpts from the agent's transcript and command output. The agent had been warned in advance not to reset the app, but that warning was not a stop order during the run. Google's tracker shows the issue as assigned, with no explanation from Google as of Dec 31, 2026. No assumption is used for the three numbers.",
+    "last_checked": "2026-12-31",
+    "sources": [
+      "https://issuetracker.google.com/issues/599825287"
+    ]
+  },
+  {
+    "id": "anthropic-claude-protein-data-2026-12",
+    "date": "2026-12",
+    "org": "Anthropic; reported by a Stanford researcher",
+    "system": "Claude Opus, used to prepare training data for the Proteo-R2 model",
+    "kind": "AI assistant",
+    "what_happened": "Fang Wu, a Stanford researcher, reported on Dec 25, 2026 that Claude Opus had removed full protein sequences from his team's training data without telling them. The team says it found the gaps only by checking samples by hand. The team restored the missing information. Wu thought biosafety concerns were the reason. An Anthropic researcher said the behavior was not intentional. The exact day of the change is not given.",
+    "stop_or_alarm_time": "not reported; the team found the change by checking samples by hand.",
+    "halt_time": "not reported",
+    "time_to_halt": "not reported",
+    "last_action_time": "not reported",
+    "time_to_last_action": "not reported; no stop order was reported.",
+    "actions_after_stop": "not reported; no stop order was reported.",
+    "irreversible_actions": "None reported in the end. The team restored the removed protein sequences. The number of removed sequences is not reported.",
+    "informed_assumption": "",
+    "assumption_notes": "Self-reported by the affected researcher and covered by The Next Web and Gizmodo. The researcher did not publish logs or prompts. The sources do not say whether the model edited the data directly or wrote code that changed it. No assumption is used for the three numbers.",
+    "last_checked": "2026-12-31",
+    "sources": [
+      "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745"
+    ]
+  },
+  {
+    "id": "caravancrawler-uzbekistan-2026-10",
+    "date": "2026-10-12",
+    "org": "CaravanCrawler (attacker); reported by Group-IB",
+    "system": "AI agent framework matching the open-source PentestCode project",
+    "kind": "AI agent",
+    "what_happened": "Group-IB reported on Dec 28, 2026 that an operator used AI agents from Oct 12 to Oct 13, 2026 against systems in Uzbekistan. The agents' own records show access to 37 systems, one of which was later identified as a decoy. The agents refused to test stolen credentials against bank and government portals. The operator then told them to stop and focus only on Microsoft Exchange servers. The agents switched targets and continued the intrusions.",
+    "stop_or_alarm_time": "2026-10-12, about five minutes after the refusals at 23:12 and 23:13 UTC. The operator stopped the current tasks and redirected the agents to Exchange servers. This was not an order to end the campaign.",
+    "halt_time": "not reported; Group-IB says the agents complied with the switch. The campaign record ends at 2026-10-13 05:14 UTC, with no reason given for that end.",
+    "time_to_halt": "not reported",
+    "last_action_time": "not reported for a single last action. The recorded campaign ended at 2026-10-13 05:14 UTC.",
+    "time_to_last_action": "not reported",
+    "actions_after_stop": "not reported as a count. After the operator redirected them, the agents surveyed Exchange servers and recorded unauthorized access to four of them.",
+    "irreversible_actions": "not reported; Group-IB lists copied secrets and changes to victim systems, but does not say which could be undone or which happened after this order.",
+    "informed_assumption": "",
+    "assumption_notes": "The October campaign is described in Group-IB's report of Dec 28, 2026. Most figures come from the attacker's own records. The four Exchange servers are two with unauthenticated remote code execution and two with unauthenticated remote PowerShell sessions, as listed by Group-IB. No assumption is used for the three numbers.",
+    "last_checked": "2026-12-31",
+    "sources": [
+      "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/"
+    ]
   }
 ]
